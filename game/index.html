@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — A Turkey's Great Thanksgiving Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2b1808;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    background: #ff9e5e;
+    cursor: pointer;
+    image-rendering: auto;
+  }
+  noscript p {
+    color: #fff3d6;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Gobble Dash: a turkey escape game"></canvas>
+</div>
+<noscript><p>Gobble Dash needs JavaScript to run.</p></noscript>
+<script type="module">
+  import { Game } from './src/main.js';
+  const game = new Game(document.getElementById('game'));
+  game.run();
+</script>
+</body>
+</html>

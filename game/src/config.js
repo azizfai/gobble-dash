@@ -1,0 +1,90 @@
+// Gobble Dash — tuning constants for the whole game.
+// One place for every number a designer would tweak: speeds, sizes, spawn
+// rates, scoring and the three stages of the escape (farmyard, barn, kitchen).
+export const CONFIG = {
+  width: 1280,
+  height: 720,
+  groundY: 600,
+  goalDistanceM: 1500,
+  // Player physics (pixels, seconds).
+  turkeyX: 300,
+  gravity: 2600,
+  jumpVelocity: -980,
+  doubleJumpVelocity: -820,
+  runSpeedStart: 430,
+  runSpeedMax: 740,
+  speedGainPerMetre: 0.22,
+  slideTime: 0.55,
+  dashTime: 0.45,
+  dashSpeed: 1150,
+  dashCooldown: 3.2,
+  // Farmer chase: the gap (px) between farmer and turkey. 0 means caught.
+  farmerGapStart: 280,
+  farmerGapCatch: 46,
+  farmerGapStumbleLoss: 55,
+  farmerGapChiliGain: 70,
+  farmerGapDashGain: 34,
+  farmerGapRecover: 26, // px per second the gap drifts back toward its rest
+  farmerGapRest: 240,
+  farmerSurgeOnStumble: 1.2, // seconds the farmer sprints after a stumble
+  // Lives and scoring.
+  livesStart: 3,
+  invulnerableTime: 1.6,
+  stumbleSlowTime: 0.9,
+  scorePerMetre: 1,
+  scoreCorn: 50,
+  scoreFeather: 150,
+  scoreChili: 25,
+  scoreStageBonus: 500,
+  // Spawning.
+  spawnAheadPx: 1500,
+  obstacleGapMin: 430,
+  obstacleGapMax: 780,
+  cornArcChance: 0.55,
+  featherChance: 0.1,
+  chiliChance: 0.12,
+  // Stages: [startM, endM, name, subtitle]
+  stages: [
+    { from: 0, to: 500, name: 'THE FARMYARD', sub: 'Dawn breaks. Run, Giblet, run!' },
+    { from: 500, to: 1000, name: 'THE BARN', sub: 'Through the hayloft — mind the knives!' },
+    { from: 1000, to: 1500, name: 'THE KITCHEN', sub: 'The oven is lit. Almost free!' },
+  ],
+};
+
+// Autumn palette shared by every drawing routine.
+export const PALETTE = {
+  skyTop: '#ffd9a0',
+  skyMid: '#ffb877',
+  skyBottom: '#ff9e5e',
+  sun: '#fff3c4',
+  hillFar: '#c98a4b',
+  hillNear: '#a86f3c',
+  ground: '#8a5a2b',
+  groundTop: '#b07a3e',
+  fence: '#7a4a22',
+  barnRed: '#a63d2a',
+  barnDark: '#7e2c1e',
+  kitchenWall: '#e8cfa8',
+  kitchenTile: '#c9a06a',
+  turkeyBody: '#8a5a2b',
+  turkeyDark: '#6b4420',
+  turkeyLight: '#c98a4b',
+  turkeyHead: '#d97b4f',
+  wattle: '#d92b2b',
+  beak: '#f2a007',
+  feather: '#7a4a22',
+  farmerShirt: '#4a7a3d',
+  farmerOveralls: '#3d5a80',
+  farmerSkin: '#e8b88a',
+  farmerHat: '#c9a227',
+  ovenBody: '#2b2b2e',
+  ovenGlow: '#ff7a1a',
+  knifeBlade: '#dfe6ee',
+  knifeHandle: '#5a3a1a',
+  corn: '#ffd23d',
+  hudBg: 'rgba(43, 24, 8, 0.72)',
+  hudText: '#fff3d6',
+  hudAccent: '#ffd23d',
+  danger: '#e63946',
+  good: '#7bc96f',
+};
